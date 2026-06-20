@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com:TanookiLabs/eslint-config-tanooki.git"
+    "url": "git+https://github.com/TanookiLabs/eslint-config-tanooki.git"
   },
   "author": "Tanooki Labs",
   "license": "MIT",
